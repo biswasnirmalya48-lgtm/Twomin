@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "worker/index.ts",
+      "use": "@vercel/node",
+      "config": { "runtime": "nodejs26.x" }
+    },
+    {
+      "src": "dist/client/index.html",
+      "use": "@vercel/static"
+    }
+  ],
+  "routes": [
+    { "src": "/api/(.*)", "dest": "/worker/index.ts" },
+    { "src": "/auth/(.*)", "dest": "/worker/index.ts" },
+    { "src": "/(.*)", "dest": "/dist/client/index.html" }
+  ]
+}
