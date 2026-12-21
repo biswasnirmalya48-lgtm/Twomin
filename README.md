@@ -43,7 +43,7 @@ This builds the client into `dist/client` and the worker into `dist/worker.js`.
 ## Deploy
 
 - **Cloudflare Workers:** set the D1 binding `DB`, add secrets, then run `npx wrangler deploy`.
-- **Vercel:** import the repo, add the environment variables, and deploy. `vercel.json` sends `/api/*` and `/auth/*` to the worker and all other paths to the app.
+- **Vercel:** import the repo and deploy. The Vercel config builds the Vite frontend into `dist/client` and serves it with a single-page app rewrite. The Vercel deploy serves the frontend only. For sign-in, saving, and publishing, deploy the worker and D1 database on Cloudflare and add the worker environment variables.
 
 ## Project layout
 
