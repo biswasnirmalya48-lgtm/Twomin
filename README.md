@@ -58,3 +58,7 @@ worker/              Hono API, AI draft, PDF text, D1 access
 wrangler.toml        Cloudflare Worker and D1 config
 vercel.json          Vercel routes
 ```
+
+## License
+
+MIT License. Copyright (c) 2026 Nirmalya Biswas. See [LICENSE](LICENSE) for the full text.
